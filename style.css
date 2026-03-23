@@ -1,0 +1,71 @@
+body {
+    background: #eef2f3;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.container {
+    background: white;
+    padding: 20px 40px;
+    border-radius: 12px;
+    width: 650px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+.answerBtn {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 14px;
+    font-size: 17px;
+    cursor: pointer;
+    border-radius: 6px;
+    border: none;
+    background: #e6e6e6;
+}
+
+.answerBtn:hover {
+    background: #dcdcdc;
+}
+
+.correct {
+    background-color: #7cd881 !important;
+}
+
+.wrong {
+    background-color: #ff6b6b !important;
+}
+
+#nextBtn {
+    margin-top: 20px;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 6px;
+    border: none;
+    background: #4a90e2;
+    color: white;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+#progress {
+    width: 100%;
+    height: 22px;
+    background: #ccc;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #4caf50;
+    transition: width 0.4s ease;
+}
